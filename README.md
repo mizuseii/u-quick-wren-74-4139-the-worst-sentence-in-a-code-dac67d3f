@@ -22,6 +22,16 @@ python3 main.py
 
 This writes the entry line — and nothing else — to `/output/entry.txt`, with no trailing newline.
 
+## Why this line
+
+Six candidates were ranked against the judge's brief (one sentence, funny
+from recognition, specific, said in one breath, fresh angle). This one won:
+it is the most specific — a pull request, a 4,000-line diff, the description
+field — and it sounds overheard rather than written. The runners-up were
+"I left 47 comments on this pull request, and 46 of them are just the word
+'why'." and "Your tests all pass, which would be great news if any of them
+actually tested anything." See `candidates.md` for the full ranking.
+
 ## Determinism
 
 `main.py` is fully deterministic: no network, no randomness, no time dependence, no input. Running it any number of times produces byte-identical output.
